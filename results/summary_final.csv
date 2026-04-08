@@ -1,0 +1,13 @@
+Run,Strategy,Backbone,Clean Acc (%),Mean Robust (%),Trainable Params,Infer (ms),Train Time (min),GFLOPs
+efficientnetv2_s__full,full,efficientnetv2_s,87.56,71.27,20306869,56.67,1229.6,2.848780445
+efficientnetv2_s__batchnorm,batchnorm,efficientnetv2_s,85.01,63.48,283253,36.58,123.1,2.848780445
+resnet18__full,full,resnet18,79.04,58.8,11228325,4.51,100.8,1.813622757
+resnet18__adapter,adapter,resnet18,72.24,55.68,175909,6.58,77.0,1.862434597
+resnet18__batchnorm,batchnorm,resnet18,71.22,54.25,61413,4.65,65.1,1.813622757
+efficientnetv2_s__custom,custom,efficientnetv2_s,67.18,48.33,129381,32.38,106.7,2.848780445
+efficientnetv2_s__linear_probe,linear_probe,efficientnetv2_s,64.13,42.95,129381,23.35,62.7,2.848780445
+efficientnetv2_s__lora,lora,efficientnetv2_s,64.1,43.06,129381,30.3,66.3,2.848780445
+efficientnetv2_s__adapter,adapter,efficientnetv2_s,63.62,42.77,294565,33.06,70.9,2.848945629
+resnet18__lora,lora,resnet18,59.43,43.44,51813,3.92,58.9,1.813622757
+resnet18__linear_probe,linear_probe,resnet18,59.39,43.44,51813,3.32,58.0,1.813622757
+resnet18__custom,custom,resnet18,55.18,42.54,51813,4.2,100.8,1.813622757
