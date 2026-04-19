@@ -1,13 +1,13 @@
 Run,Strategy,Backbone,Clean Acc (%),Mean Robust (%),Trainable Params,Infer (ms),Train Time (min)
-efficientnetv2_s__full,full,efficientnetv2_s,87.9,70.15,20306869,27.1,1280.7
-efficientnetv2_s__custom,custom,efficientnetv2_s,85.68,71.64,526629,36.88,106.8
-efficientnetv2_s__batchnorm,batchnorm,efficientnetv2_s,85.06,63.4,283253,23.02,163.1
-efficientnetv2_s__lora,lora,efficientnetv2_s,82.59,62.21,526629,31.09,81.5
-resnet18__full,full,resnet18,79.2,59.57,11228325,4.77,92.2
-resnet18__adapter,adapter,resnet18,72.19,55.45,175909,3.66,58.8
-resnet18__lora,lora,resnet18,72.12,55.9,165477,3.35,59.2
-resnet18__batchnorm,batchnorm,resnet18,71.26,54.65,61413,3.14,57.7
-resnet18__custom,custom,resnet18,70.74,57.58,165477,6.83,92.6
-efficientnetv2_s__linear_probe,linear_probe,efficientnetv2_s,64.04,42.76,129381,24.39,65.5
-efficientnetv2_s__adapter,adapter,efficientnetv2_s,63.32,41.09,294565,30.64,64.7
-resnet18__linear_probe,linear_probe,resnet18,59.42,43.49,51813,2.45,59.4
+efficientnetv2_s__full,full,efficientnetv2_s,87.9,70.15,20306869,16.62,0.0
+efficientnetv2_s__custom,custom,efficientnetv2_s,85.68,71.64,526629,23.79,0.0
+efficientnetv2_s__batchnorm,batchnorm,efficientnetv2_s,85.06,63.4,283253,15.49,0.0
+efficientnetv2_s__lora,lora,efficientnetv2_s,82.59,62.21,526629,25.03,0.0
+resnet18__full,full,resnet18,79.2,59.57,11228325,3.11,0.0
+resnet18__adapter,adapter,resnet18,72.19,55.45,175909,2.82,0.0
+resnet18__lora,lora,resnet18,72.12,55.9,165477,4.57,0.0
+resnet18__batchnorm,batchnorm,resnet18,71.26,54.65,61413,2.43,0.0
+resnet18__custom,custom,resnet18,70.74,57.58,165477,6.52,0.0
+efficientnetv2_s__linear_probe,linear_probe,efficientnetv2_s,64.04,42.76,129381,20.91,0.0
+efficientnetv2_s__adapter,adapter,efficientnetv2_s,63.32,41.09,294565,15.76,0.0
+resnet18__linear_probe,linear_probe,resnet18,59.42,43.49,51813,3.59,0.0
